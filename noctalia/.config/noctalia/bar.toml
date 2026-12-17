@@ -1,0 +1,18 @@
+[widget.pika]
+type = "jonas/pika:status"
+
+[bar.default]
+end = [
+    "media",
+    "tray",
+    "pika",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]

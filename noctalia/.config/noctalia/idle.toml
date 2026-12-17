@@ -1,0 +1,14 @@
+# Idle-Verhalten (ersetzt hypridle): Werte wie vorher in hypridle.conf
+[idle]
+behavior_order = ["lock", "screen-off"]
+pre_action_fade_seconds = 2.0
+
+[idle.behavior.lock]
+timeout = 300          # 5 min → Noctalia-Lockscreen
+action  = "lock"
+enabled = true
+
+[idle.behavior.screen-off]
+timeout = 900          # 15 min → Monitor aus, geht bei Aktivität wieder an
+action  = "screen_off"
+enabled = true

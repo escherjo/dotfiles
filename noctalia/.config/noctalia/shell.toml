@@ -1,0 +1,9 @@
+[shell]
+polkit_agent = true # Auth-Dialoge (fprintd, NetworkManager, Flatpak, Mounts ...) durch Noctalia
+
+[shell.panel]
+transparency_mode = "glass"
+
+[lockscreen]
+transition = ["fade"]
+transition_duration = 300

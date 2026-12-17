@@ -56,3 +56,4 @@ font-style = Regular
 font-size = 12 
 font-feature = +liga
 font-feature = "ss01"
+term = xterm-256color
